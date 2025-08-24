@@ -1,0 +1,14 @@
+import random
+
+def generate_random_list():
+    random_list = [random.randint(1, 100) for i in range(10)]
+    return random_list
+
+def find_max_value_in_list(input_list):
+    max_value = max(input_list)
+    return max_value
+
+random_list = generate_random_list()
+max_value = find_max_value_in_list(random_list)
+print("Random list:", random_list)
+print("Max value in the list:", max_value)
